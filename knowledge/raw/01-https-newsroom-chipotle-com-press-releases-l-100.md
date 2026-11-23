@@ -1,7 +1,7 @@
 ---
 title: chipotle news releases
 url: https://newsroom.chipotle.com/press-releases?l=100
-scraped_at: 2026-11-16T14:26:59
+scraped_at: 2026-11-23T16:59:41
 ---
 
 [Skip to main content](https://newsroom.chipotle.com/press-releases?l=100#content)
@@ -55,6 +55,50 @@ Asset Types
 PhotosVideoAudioDocumentsEventsStandard
 
 [Basic Search](https://newsroom.chipotle.com/press-releases?l=100#)
+
+- [![](https://mmx.prnewswire.com/media/MS2040452/Back-Home-Bogo-PR.jpg?id=OA3093340&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR)
+
+
+
+Nov 20, 2026
+
+
+
+[CHIPOTLE BRINGS BACK "BACK HOME BOGO" FOR THE BIGGEST REUNION NIGHT OF THE YEAROpens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR)
+
+
+
+
+
+On Wednesday, November 25, Chipotle Rewards members can score an in-restaurant BUY-ONE-GET-ONE (BOGO) entrée from 5 to 9 p.m. local time at participating U.S. restaurants1 Following Thanksgiving,...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR#assets_20295_122902-117)
+
+- [![](https://mmx.prnewswire.com/media/MS2032392/Chipotle-Mexican-Grill.jpg?id=OA3071235&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES)
+
+
+
+Nov 16, 2026
+
+
+
+[CHIPOTLE DEBUTS THE "SNEAK IT IN" HOODIE DESIGNED TO DISCREETLY BRING BURRITOS TO THE MOVIESOpens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES)
+
+
+
+
+
+Dropping November 18 at 9 a.m. PT exclusively on ChipotleGoods.com, the limited-edition "Sneak It In" hoodie arrives in time for hit movie releases and holiday gifting The hoodie features a...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES#assets_20295_122901-117)
 
 - [![](https://mmx.prnewswire.com/media/MS2029697/2611_CMG_Friday13thTattoo26-Wiz_PR-ASSET_WIZ_v1_1920x1080.jpg?id=OA3064320&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-09-CHIPOTLE-BRINGS-BACK-RECORD-BREAKING-TATTED-LIKE-A-CHIPOTLE-BAG-BOGO-ON-FRIDAY,-NOVEMBER-13)
 
@@ -1369,28 +1413,6 @@ Chipotle Mexican Grill (NYSE:CMG) today announced a new addition to its board of
 
   - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122829-117)
 
-- [![](https://mma.prnewswire.com/media/2828504/Back_Home_Bogo.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE)
-
-
-
-Nov 20, 2025
-
-
-
-[CHIPOTLE REUNITES HOMETOWN FRIENDS WITH A BUY-ONE-GET-ONE (BOGO) ENTRÉE OFFER ON THANKSGIVING EVEOpens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE)
-
-
-
-
-
-On the night before Thanksgiving, a popular time for young adults to reconnect with friends, Chipotle will fuel hometown reunions with an in-restaurant BUY-ONE-GET-ONE (BOGO) entrée offer on...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE#assets_20295_122828-117)
-
 - [![](https://mma.prnewswire.com/media/2817635/1920x1080_PR_RIVALRY_WEEK.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-11-10-CHIPOTLE-LAUNCHES-CHIPOTLE-U-RIVALRY-WEEK-TO-REWARD-TOP-10-COLLEGE-TOWNS-WITH-FREE-CHIPOTLE,1)
 
 
@@ -2057,28 +2079,6 @@ The company's newest menu innovation brings chipotle heat with a touch of sweet 
 
 
   - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-03-06-CHIPOTLES-HIGHLY-ANTICIPATED-CHIPOTLE-HONEY-CHICKEN-HAS-ARRIVED#assets_20295_122791-117)
-
-- [![](https://mma.prnewswire.com/media/2628096/Unfolded_Chipotle.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG)
-
-
-
-Feb 26, 2025
-
-
-
-[CHIPOTLE PREMIERES "UNFOLDED" - AN ANIMATED SHORT FILM FEATURING A COVER BY HALSEY ALONGSIDE $2 MILLION DONATION TO SUPPORT SUSTAINABLE AGOpens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG)
-
-
-
-
-
-"Unfolded" highlights ways Chipotle's Food With Integrity principles could help Cultivate a Better World As part of previously announced commitments, Chipotle has pledged $2 million across leading...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG#assets_20295_122790-117)
 
 Show
 
