@@ -1,12 +1,24 @@
 ---
-title: Chipotle Mexican Grill - Articles - Food Business News
+title: Chipotle Mexican Grill - Articles
 url: https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill
-scraped_at: 2026-09-07T11:13:34
+scraped_at: 2026-12-15T00:04:35
 ---
 
-[Skip To Content](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill#skip-target)
+
 
 # Chipotle Mexican Grill    [![Chipotle Mexican Grill RSS Feed](https://www.foodbusinessnews.net/images/icons/rss.gif)\ RSS](https://www.foodbusinessnews.net/rss/topic/337-chipotle-mexican-grill)
+
+[![Slideshow lead graphic](https://www.foodbusinessnews.net/ext/resources/2026/09/11/Slideshow-lead.webp?height=488&t=1789142958&width=650)](https://www.foodbusinessnews.net/articles/30996-slideshow-serving-up-sweet-menu-innovations "Slideshow: Serving up sweet menu innovations")
+
+## [Slideshow: Serving up sweet menu innovations](https://www.foodbusinessnews.net/articles/30996-slideshow-serving-up-sweet-menu-innovations)
+
+Sep 11, 2026
+
+By [Caleb Wilson](https://www.foodbusinessnews.net/authors/108-caleb-wilson)
+
+Foodservice introductions include a variety of limited-time desserts.
+
+[Read More](https://www.foodbusinessnews.net/articles/30996-slideshow-serving-up-sweet-menu-innovations "Slideshow: Serving up sweet menu innovations")
 
 [![Slideshow lead graphic](https://www.foodbusinessnews.net/ext/resources/2026/01/07/Slideshow-lead.webp?height=488&t=1767796138&width=650)](https://www.foodbusinessnews.net/articles/29585-slideshow-condiment-innovation-for-every-occasion "Slideshow: Condiment innovation for every occasion")
 
@@ -116,29 +128,15 @@ Most new restaurants to feature drive-thru lanes.
 
 [Read More](https://www.foodbusinessnews.net/articles/27708-chipotle-diversifying-sourcing-amid-tariff-talk "Chipotle diversifying sourcing amid tariff talk ")
 
-[![Scott Boatwright](https://www.foodbusinessnews.net/ext/resources/2024/11/13/Chipotle-CEO-Lead.webp?height=488&t=1731508580&width=650)](https://www.foodbusinessnews.net/articles/27171-chipotle-names-new-ceo "Chipotle names new CEO   ")
-
-## [Chipotle names new CEO](https://www.foodbusinessnews.net/articles/27171-chipotle-names-new-ceo)
-
-Nov 13, 2024
-
-By [Brooke Just](https://www.foodbusinessnews.net/authors/111-brooke-just)
-
-Scott Boatwright has been the company’s interim CEO since August.
-
-[Read More](https://www.foodbusinessnews.net/articles/27171-chipotle-names-new-ceo "Chipotle names new CEO   ")
-
-Previous _1_ [2](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=2) [3](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=3) [4](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=4) [5](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=5) [6](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=6) [7](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=7) [8](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=8) [9](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=9)… [12](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=12) [13](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=13) [Next](https://www.foodbusinessnews.net/articles/topic/337-chipotle-mexican-grill?page=2)
-
 # [Featured Webinars](https://www.foodbusinessnews.net/events/category/355/range/12-months)
 
-- # 29
+- # 16
 
 
 
 
 
-Sep
+Nov
 
 
 
@@ -148,48 +146,48 @@ Sep
 
 
 
-[Register](https://www.foodbusinessnews.net/events/114-the-new-era-of-decision-intelligence-powered-by-ai)
+[Register](https://www.foodbusinessnews.net/events/119-before-the-label-are-nutrition-warnings-changing-what-consumers-buy)
 
 
 
 
 
-# [The New Era of Decision Intelligence, Powered by AI](https://www.foodbusinessnews.net/events/114-the-new-era-of-decision-intelligence-powered-by-ai)
+# [Before the Label: Are Nutrition Warnings Changing What Consumers Buy?](https://www.foodbusinessnews.net/events/119-before-the-label-are-nutrition-warnings-changing-what-consumers-buy)
 
 
 ## Current Issues & Directories
 
-[![FBN](https://www.foodbusinessnews.net/ext/resources/DigitalEditions/FBNcover.jpg)](https://digital.foodbusinessnews.net/)[![FBNstyle=](https://www.foodbusinessnews.net/ext/resources/DigitalEditions/CorporateProfiles.jpg)](https://www.nxtbook.com/sosland/mbncp/mbncp_2025_11_01/index.php)
+[![FBN](https://www.foodbusinessnews.net/ext/resources/DigitalEditions/FBNcover.jpg)](https://digital.foodbusinessnews.net/)[![FBNstyle=](https://www.foodbusinessnews.net/ext/resources/DigitalEditions/CorporateProfiles.jpg)](https://www.nxtbook.com/sosland/mbncp/mbncp_2026_10_01/index.php)
 
 # Popular Articles
 
-- # [Barilla expands pasta portfolio with Goodles acquisition](https://www.foodbusinessnews.net/articles/30946-barilla-expands-pasta-portfolio-with-goodles-acquisition)
+- # [Kraft Heinz CEO issues warning on UPF regulation](https://www.foodbusinessnews.net/articles/31471-kraft-heinz-ceo-issues-warning-on-upf-regulation)
 
-- # [Avocado oil claims coming under fire](https://www.foodbusinessnews.net/articles/30902-avocado-oil-claims-coming-under-fire)
+- # [Hojicha named flavor of the year for 2027](https://www.foodbusinessnews.net/articles/31460-hojicha-named-flavor-of-the-year-for-2027)
 
-- # [Mondelez bringing Grenade to the US](https://www.foodbusinessnews.net/articles/30892-mondelez-bringing-grenade-to-the-us)
+- # [Conagra Brands to restructure](https://www.foodbusinessnews.net/articles/31423-conagra-brands-to-restructure)
 
-- # [How high can whey prices go?](https://www.foodbusinessnews.net/articles/30880-how-high-can-whey-prices-go)
+- # [GLP-1 disruption of consumer spending accelerating](https://www.foodbusinessnews.net/articles/31411-glp-1-disruption-of-consumer-spending-accelerating)
 
 
 # Popular Galleries
 
-- [![Panera fall menu](https://www.foodbusinessnews.net/ext/resources/2026/08/14/Panera-fall-menu.webp?crop=true&height=300&t=1786725239&width=400)](https://www.foodbusinessnews.net/media/photos/4828-fall-flavor-innovation-on-the-rise)
+- [![Quality steak slices](https://www.foodbusinessnews.net/ext/resources/2026/11/18/Quality-Steak-slices.webp?crop=true&height=300&t=1795014709&width=400)](https://www.foodbusinessnews.net/media/photos/4855-taking-convenient-innovations-to-the-next-level)
 
-## [Fall flavor innovation on the rise](https://www.foodbusinessnews.net/media/photos/4828-fall-flavor-innovation-on-the-rise)
-
-
-
-
-
-Operators are introducing seasonal additions to their menus.
-
-- [![Campbells protein soup](https://www.foodbusinessnews.net/ext/resources/2026/08/12/Campbells-protein-soup.webp?crop=true&height=300&t=1786542267&width=400)](https://www.foodbusinessnews.net/media/photos/4827-protein-continues-to-power-product-development)
-
-## [Protein continues to power product development](https://www.foodbusinessnews.net/media/photos/4827-protein-continues-to-power-product-development)
+## [Taking convenient innovations to the next level](https://www.foodbusinessnews.net/media/photos/4855-taking-convenient-innovations-to-the-next-level)
 
 
 
 
 
-Manufacturers are incorporating higher protein content in unique formats to garner consumer attention.
+Innovations include trending formats and functional attributes like protein.
+
+- [![Panera bread holiday ltos](https://www.foodbusinessnews.net/ext/resources/2026/11/20/Panera-Bread-holiday-LTOs.webp?crop=true&height=300&t=1795195106&width=400)](https://www.foodbusinessnews.net/media/photos/4856-holiday-ltos-driving-menu-innovation)
+
+## [Holiday LTOs driving menu innovation](https://www.foodbusinessnews.net/media/photos/4856-holiday-ltos-driving-menu-innovation)
+
+
+
+
+
+Operators are adding seasonal sips and baked foods to their menus.

@@ -1,60 +1,302 @@
 ---
 title: chipotle news releases
 url: https://newsroom.chipotle.com/press-releases?l=100
-scraped_at: 2026-09-28T12:32:55
+scraped_at: 2026-12-15T00:04:35
 ---
-
-[Skip to main content](https://newsroom.chipotle.com/press-releases?l=100#content)
 
 # CHIPOTLE NEWS RELEASES
 
 News releases are archived for three years and are presented in chronological order. Please use the search bar below to search News Releases.
 
-September 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 | 31 | 1 | 2 | 3 | 4 | 5 |
-| 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| 27 | 28 | 29 | 30 | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
-Cancel Go
-
-September 2026
+December 2026
 
 | Sun | Mon | Tue | Wed | Thu | Fri | Sat |
 | --- | --- | --- | --- | --- | --- | --- |
-| 30 | 31 | 1 | 2 | 3 | 4 | 5 |
-| 6 | 7 | 8 | 9 | 10 | 11 | 12 |
-| 13 | 14 | 15 | 16 | 17 | 18 | 19 |
-| 20 | 21 | 22 | 23 | 24 | 25 | 26 |
-| 27 | 28 | 29 | 30 | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-
-Cancel Go
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
 [Alerts![](https://newsroom.chipotle.com/images/webdriver/email_alerts.png)Opens in new window](https://newsroom.chipotle.com/alerts?type=2)
 
-YearAll Years20262025202420232022202120202019201820172016KeywordsGo
+- [![](https://mmx.prnewswire.com/media/MS2052919/A022C002_2411204N-_Lissette_B-1-1.jpg?id=OA3128634&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
 
-[Advanced Search](https://newsroom.chipotle.com/press-releases?l=100#)
 
-Search
 
-Search Headlines Only
+Dec 14, 2026
 
-From
 
-To
 
-Asset Types
+[CHIPOTLE INTRODUCES AI-POWERED PREP TECHNOLOGY AND NAMES FIRST VP OF AIOpens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI)
 
-PhotosVideoAudioDocumentsEventsStandard
 
-[Basic Search](https://newsroom.chipotle.com/press-releases?l=100#)
+
+
+
+Cook to Needs, which uses demand forecasting based on artificial intelligence (AI) to provide ingredient-level preparation guidance, rolled out nationally this month Graham Ganssle joins Chipotle...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-12-14-CHIPOTLE-INTRODUCES-AI-POWERED-PREP-TECHNOLOGY-AND-NAMES-FIRST-VP-OF-AI#assets_20295_122904-117)
+
+- Dec 10, 2026
+
+
+
+[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2026 RESULTS ON FEBRUARY 2, 2027Opens in new window](https://newsroom.chipotle.com/2026-12-10-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2026-RESULTS-ON-FEBRUARY-2,-2027)
+
+
+
+
+
+Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Tuesday, February 2, 2027, at 4:30 p.m. ET to discuss fourth quarter and full year 2026 financial results and provide a business...
+
+- [![](https://mmx.prnewswire.com/media/MS2040452/Back-Home-Bogo-PR.jpg?id=OA3093340&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR)
+
+
+
+Nov 20, 2026
+
+
+
+[CHIPOTLE BRINGS BACK "BACK HOME BOGO" FOR THE BIGGEST REUNION NIGHT OF THE YEAROpens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR)
+
+
+
+
+
+On Wednesday, November 25, Chipotle Rewards members can score an in-restaurant BUY-ONE-GET-ONE (BOGO) entrée from 5 to 9 p.m. local time at participating U.S. restaurants1 Following Thanksgiving,...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-20-CHIPOTLE-BRINGS-BACK-BACK-HOME-BOGO-FOR-THE-BIGGEST-REUNION-NIGHT-OF-THE-YEAR#assets_20295_122902-117)
+
+- [![](https://mmx.prnewswire.com/media/MS2032392/Chipotle-Mexican-Grill.jpg?id=OA3071235&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES)
+
+
+
+Nov 16, 2026
+
+
+
+[CHIPOTLE DEBUTS THE "SNEAK IT IN" HOODIE DESIGNED TO DISCREETLY BRING BURRITOS TO THE MOVIESOpens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES)
+
+
+
+
+
+Dropping November 18 at 9 a.m. PT exclusively on ChipotleGoods.com, the limited-edition "Sneak It In" hoodie arrives in time for hit movie releases and holiday gifting The hoodie features a...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-16-CHIPOTLE-DEBUTS-THE-SNEAK-IT-IN-HOODIE-DESIGNED-TO-DISCREETLY-BRING-BURRITOS-TO-THE-MOVIES#assets_20295_122901-117)
+
+- [![](https://mmx.prnewswire.com/media/MS2029697/2611_CMG_Friday13thTattoo26-Wiz_PR-ASSET_WIZ_v1_1920x1080.jpg?id=OA3064320&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-11-09-CHIPOTLE-BRINGS-BACK-RECORD-BREAKING-TATTED-LIKE-A-CHIPOTLE-BAG-BOGO-ON-FRIDAY,-NOVEMBER-13)
+
+
+
+Nov 9, 2026
+
+
+
+[CHIPOTLE BRINGS BACK RECORD-BREAKING "TATTED LIKE A CHIPOTLE BAG" BOGO ON FRIDAY, NOVEMBER 13Opens in new window](https://newsroom.chipotle.com/2026-11-09-CHIPOTLE-BRINGS-BACK-RECORD-BREAKING-TATTED-LIKE-A-CHIPOTLE-BAG-BOGO-ON-FRIDAY,-NOVEMBER-13)
+
+
+
+
+
+Chipotle's Friday the 13th promotion returns Friday, November 13 with a one-hour flash BUY-ONE-GET-ONE (BOGO) entrée offer for tattooed guests from 3 to 4 p.m. local time at participating...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-11-09-CHIPOTLE-BRINGS-BACK-RECORD-BREAKING-TATTED-LIKE-A-CHIPOTLE-BAG-BOGO-ON-FRIDAY,-NOVEMBER-13#assets_20295_122899-117)
+
+- [![](https://newsroom.chipotle.com/file.php/181412/10.6Updated-All31200.jpg?thumbnail=144)Opens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES)
+
+
+
+Nov 4, 2026
+
+
+
+[CHIPOTLE EXPANDS ATHLETE CARD PROGRAM TO MORE THAN 2,300 COLLEGE ATHLETESOpens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES)
+
+
+
+
+
+Florida State joins The Ohio State University, University of Florida and University of Georgia as the fourth athletic department in Chipotle's growing Athlete Card program
+
+
+
+
+
+  - [Photos4Opens in new window](https://newsroom.chipotle.com/2026-11-04-CHIPOTLE-EXPANDS-ATHLETE-CARD-PROGRAM-TO-MORE-THAN-2,300-COLLEGE-ATHLETES#assets_20295_122898-117)
+
+- Oct 28, 2026
+
+
+
+[CHIPOTLE ANNOUNCES THIRD QUARTER 2026 RESULTSOpens in new window](https://newsroom.chipotle.com/2026-10-28-CHIPOTLE-ANNOUNCES-THIRD-QUARTER-2026-RESULTS)
+
+
+
+
+
+COMPARABLE RESTAURANT SALES INCREASE 2.1% AS CHIPOTLE DELIVERS A THIRD CONSECUTIVE QUARTER OF POSITIVE TRANSACTION GROWTH NEWPORT BEACH, Calif., Oct. 28, 2026 /PRNewswire/ -- Chipotle Mexican...
+
+- [![](https://mmx.prnewswire.com/media/MS2020006/1920x1080-PR-Image_Brisket-without-Text.jpg?id=OA3037614&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-10-26-CHIPOTLE-TO-BRING-BACK-MESQUITE-SMOKED-BRISKET-FOR-THE-HEART-OF-FOOTBALL-SEASON)
+
+
+
+Oct 26, 2026
+
+
+
+[CHIPOTLE TO BRING BACK MESQUITE-SMOKED BRISKET FOR THE HEART OF FOOTBALL SEASONOpens in new window](https://newsroom.chipotle.com/2026-10-26-CHIPOTLE-TO-BRING-BACK-MESQUITE-SMOKED-BRISKET-FOR-THE-HEART-OF-FOOTBALL-SEASON)
+
+
+
+
+
+With a history of selling out earlier than anticipated, Smoked Brisket returns to restaurants for a limited time beginning November 5 Smoked Brisket is mesquite-smoked for hours before being...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-10-26-CHIPOTLE-TO-BRING-BACK-MESQUITE-SMOKED-BRISKET-FOR-THE-HEART-OF-FOOTBALL-SEASON#assets_20295_122895-117)
+
+- [![](https://mmx.prnewswire.com/media/MS2016613/1920x1080-PR-Boorito-Skeleton-Hand.jpg?id=OA3028041&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-10-20-BOORITO-RETURNS-CHIPOTLE-TO-OFFER-6-ENTREES-ON-HALLOWEEN-2026)
+
+
+
+Oct 20, 2026
+
+
+
+[BOORITO RETURNS: CHIPOTLE TO OFFER $6 ENTREES ON HALLOWEEN 2026Opens in new window](https://newsroom.chipotle.com/2026-10-20-BOORITO-RETURNS-CHIPOTLE-TO-OFFER-6-ENTREES-ON-HALLOWEEN-2026)
+
+
+
+
+
+Chipotle Rewards members who visit a Chipotle restaurant in costume from 3 p.m. to close on October 31 can score a $6 entrée1 NEWPORT BEACH, Calif., Oct. 20, 2026 /PRNewswire/ -- Some Halloween...
+
+
+
+
+
+  - [Photos1Opens in new window](https://newsroom.chipotle.com/2026-10-20-BOORITO-RETURNS-CHIPOTLE-TO-OFFER-6-ENTREES-ON-HALLOWEEN-2026#assets_20295_122893-117)
+
+- [![](https://mmx.prnewswire.com/media/MS2011799/Chipotle_GUT_STILLS_STREET-2-2.jpg?id=OA3014400&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-10-13-CHIPOTLE-GOES-BIG-FOR-FAMILY-MEALS-WITH-THE-BIG-ASS-CHIPOTLE-BAG)
+
+
+
+Oct 13, 2026
+
+
+
+[CHIPOTLE GOES BIG FOR FAMILY MEALS WITH THE BIG ASS CHIPOTLE BAGOpens in new window](https://newsroom.chipotle.com/2026-10-13-CHIPOTLE-GOES-BIG-FOR-FAMILY-MEALS-WITH-THE-BIG-ASS-CHIPOTLE-BAG)
+
+
+
+
+
+Chipotle unveils a limited-edition, three-foot-wide, 170-liter version of its iconic takeout bag to spotlight Family Meals Family Meals are Chipotle's digital-exclusive, customizable offering...
+
+
+
+
+
+  - [Photos5Opens in new window](https://newsroom.chipotle.com/2026-10-13-CHIPOTLE-GOES-BIG-FOR-FAMILY-MEALS-WITH-THE-BIG-ASS-CHIPOTLE-BAG#assets_20295_122892-117)
+  - [Video1Opens in new window](https://newsroom.chipotle.com/2026-10-13-CHIPOTLE-GOES-BIG-FOR-FAMILY-MEALS-WITH-THE-BIG-ASS-CHIPOTLE-BAG#assets_20295_122892-115)
+
+- [![](https://mmx.prnewswire.com/media/MS2001874/01_FromGroundtoSound_PR_Cision.jpg?id=OA2985587&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-10-05-CHIPOTLE-AND-THE-LONDON-VEGETABLE-ORCHESTRA-RECORD-ORIGINAL-SONG-AT-LEGENDARY-RECORDING-STUDIO-USING-ONLY-INSTRUMENTS-MADE-FROM-VEGETABLES)
+
+
+
+Oct 5, 2026
+
+
+
+[CHIPOTLE AND THE LONDON VEGETABLE ORCHESTRA RECORD ORIGINAL SONG AT LEGENDARY RECORDING STUDIO USING ONLY INSTRUMENTS MADE FROM VEGETABLESOpens in new window](https://newsroom.chipotle.com/2026-10-05-CHIPOTLE-AND-THE-LONDON-VEGETABLE-ORCHESTRA-RECORD-ORIGINAL-SONG-AT-LEGENDARY-RECORDING-STUDIO-USING-ONLY-INSTRUMENTS-MADE-FROM-VEGETABLES)
+
+
+
+
+
+"From Ground to Sound" is an original track recorded at Abbey Road Studios with the London Vegetable Orchestra using only instruments made from vegetables featured in Chipotle restaurants Three...
+
+
+
+
+
+  - [Photos4Opens in new window](https://newsroom.chipotle.com/2026-10-05-CHIPOTLE-AND-THE-LONDON-VEGETABLE-ORCHESTRA-RECORD-ORIGINAL-SONG-AT-LEGENDARY-RECORDING-STUDIO-USING-ONLY-INSTRUMENTS-MADE-FROM-VEGETABLES#assets_20295_122891-117)
+  - [Video1Opens in new window](https://newsroom.chipotle.com/2026-10-05-CHIPOTLE-AND-THE-LONDON-VEGETABLE-ORCHESTRA-RECORD-ORIGINAL-SONG-AT-LEGENDARY-RECORDING-STUDIO-USING-ONLY-INSTRUMENTS-MADE-FROM-VEGETABLES#assets_20295_122891-115)
+
+- [![](https://newsroom.chipotle.com/file.php/181193/1PRAssetChipotle1500thOpening2026_1200SEO.jpg?thumbnail=144)Opens in new window](https://newsroom.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
+
+
+
+Sep 29, 2026
+
+
+
+[CHIPOTLE REACHES 1,500 CHIPOTLANES, ADVANCING NORTH AMERICAN GROWTH STRATEGYOpens in new window](https://newsroom.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY)
+
+
+
+
+
+The milestone restaurant will open in Florida as Chipotle expects to grow its restaurant footprint in the state by approximately 17% in 2026 and create approximately 1,500 restaurant jobs...
+
+
+
+
+
+  - [Photos4Opens in new window](https://newsroom.chipotle.com/2026-09-29-CHIPOTLE-REACHES-1,500-CHIPOTLANES,-ADVANCING-NORTH-AMERICAN-GROWTH-STRATEGY#assets_20295_122890-117)
+
+- [![](https://mmx.prnewswire.com/media/MS1996285/2609_CMG_Boorito26_PR-ASSETS_CrystalBall_v1_1920x1080.jpg?id=OA2970628&p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO)
+
+
+
+Sep 28, 2026
+
+
+
+[CHIPOTLE SUMMONS THE RETURN OF MARGARITAS IN THE COUNTDOWN TO BOORITOOpens in new window](https://newsroom.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO)
+
+
+
+
+
+After years of fans reminiscing about the Chipotle margaritas on social media, the brand is resurrecting its original recipe with a five-city "Summon the Spirits Tour" leading up to Boorito The...
+
+
+
+
+
+  - [Photos2Opens in new window](https://newsroom.chipotle.com/2026-09-28-CHIPOTLE-SUMMONS-THE-RETURN-OF-MARGARITAS-IN-THE-COUNTDOWN-TO-BOORITO#assets_20295_122889-117)
 
 - [![](https://newsroom.chipotle.com/file.php/181151/1920x1080_Quesadilla+Day-2.jpg?thumbnail=144)Opens in new window](https://newsroom.chipotle.com/2026-09-21-CHIPOTLE-CELEBRATES-NATIONAL-QUESADILLA-DAY-2026-WITH-TWO-DAYS-OF-FREE-QUESADILLAS)
 
@@ -1179,28 +1421,6 @@ Chipotle Mexican Grill (NYSE:CMG) today announced a new addition to its board of
 
   - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-11-25-CHIPOTLE-NAMES-JOSH-WEINSTEIN-TO-ITS-BOARD-OF-DIRECTORS#assets_20295_122829-117)
 
-- [![](https://mma.prnewswire.com/media/2828504/Back_Home_Bogo.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE)
-
-
-
-Nov 20, 2025
-
-
-
-[CHIPOTLE REUNITES HOMETOWN FRIENDS WITH A BUY-ONE-GET-ONE (BOGO) ENTRÉE OFFER ON THANKSGIVING EVEOpens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE)
-
-
-
-
-
-On the night before Thanksgiving, a popular time for young adults to reconnect with friends, Chipotle will fuel hometown reunions with an in-restaurant BUY-ONE-GET-ONE (BOGO) entrée offer on...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-11-20-CHIPOTLE-REUNITES-HOMETOWN-FRIENDS-WITH-A-BUY-ONE-GET-ONE-BOGO-ENTREE-OFFER-ON-THANKSGIVING-EVE#assets_20295_122828-117)
-
 - [![](https://mma.prnewswire.com/media/2817635/1920x1080_PR_RIVALRY_WEEK.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-11-10-CHIPOTLE-LAUNCHES-CHIPOTLE-U-RIVALRY-WEEK-TO-REWARD-TOP-10-COLLEGE-TOWNS-WITH-FREE-CHIPOTLE,1)
 
 
@@ -1834,240 +2054,6 @@ Fans who crack the code to Chipotle's Burrito Vault have a chance to unlock a Bu
 
   - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-03-31-CHIPOTLES-BURRITO-VAULT-GAME-IS-BACK-WITH-MORE-THAN-1-MILLION-IN-FREE-BURRITOS-AHEAD-OF-NATIONAL-BURRITO-DAY#assets_20295_122793-117)
 
-- Mar 18, 2025
-
-
-
-[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FIRST QUARTER 2025 RESULTS ON APRIL 23, 2025Opens in new window](https://newsroom.chipotle.com/2025-03-18-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FIRST-QUARTER-2025-RESULTS-ON-APRIL-23,-2025)
-
-
-
-
-
-Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Wednesday, April 23, 2025 at 4:30 PM Eastern time to discuss first quarter 2025 financial results and provide a business update...
-
-- [![](https://mma.prnewswire.com/media/2635188/Chipotle_Honey_Chicken.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-03-06-CHIPOTLES-HIGHLY-ANTICIPATED-CHIPOTLE-HONEY-CHICKEN-HAS-ARRIVED)
-
-
-
-Mar 6, 2025
-
-
-
-[CHIPOTLE'S HIGHLY ANTICIPATED CHIPOTLE HONEY CHICKEN HAS ARRIVEDOpens in new window](https://newsroom.chipotle.com/2025-03-06-CHIPOTLES-HIGHLY-ANTICIPATED-CHIPOTLE-HONEY-CHICKEN-HAS-ARRIVED)
-
-
-
-
-
-The company's newest menu innovation brings chipotle heat with a touch of sweet to any order Chipotle Honey Chicken was Chipotle's best-selling limited-time offering in a market-wide test after it...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-03-06-CHIPOTLES-HIGHLY-ANTICIPATED-CHIPOTLE-HONEY-CHICKEN-HAS-ARRIVED#assets_20295_122791-117)
-
-- [![](https://mma.prnewswire.com/media/2628096/Unfolded_Chipotle.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG)
-
-
-
-Feb 26, 2025
-
-
-
-[CHIPOTLE PREMIERES "UNFOLDED" - AN ANIMATED SHORT FILM FEATURING A COVER BY HALSEY ALONGSIDE $2 MILLION DONATION TO SUPPORT SUSTAINABLE AGOpens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG)
-
-
-
-
-
-"Unfolded" highlights ways Chipotle's Food With Integrity principles could help Cultivate a Better World As part of previously announced commitments, Chipotle has pledged $2 million across leading...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-02-26-CHIPOTLE-PREMIERES-UNFOLDED-AN-ANIMATED-SHORT-FILM-FEATURING-A-COVER-BY-HALSEY-ALONGSIDE-2-MILLION-DONATION-TO-SUPPORT-SUSTAINABLE-AG#assets_20295_122790-117)
-
-- [![](https://mma.prnewswire.com/media/2622802/Hiring_Announcement.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-02-19-CHIPOTLE-AIMS-TO-HIRE-FUTURE-BILLION-DOLLAR-BUSINESS-LEADERS-IN-NEW-BURRITO-SEASON-HIRING-PUSH)
-
-
-
-Feb 19, 2025
-
-
-
-[CHIPOTLE AIMS TO HIRE FUTURE BILLION DOLLAR BUSINESS LEADERS IN NEW "BURRITO SEASON" HIRING PUSHOpens in new window](https://newsroom.chipotle.com/2025-02-19-CHIPOTLE-AIMS-TO-HIRE-FUTURE-BILLION-DOLLAR-BUSINESS-LEADERS-IN-NEW-BURRITO-SEASON-HIRING-PUSH)
-
-
-
-
-
-Chipotle is looking to hire 20,000 additional employees for its upcoming "Burrito Season," the company's busiest time of the year running from March to May. Crew members at Chipotle can advance to...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-02-19-CHIPOTLE-AIMS-TO-HIRE-FUTURE-BILLION-DOLLAR-BUSINESS-LEADERS-IN-NEW-BURRITO-SEASON-HIRING-PUSH#assets_20295_122789-117)
-
-- Feb 4, 2025
-
-
-
-[CHIPOTLE ANNOUNCES FOURTH QUARTER AND FULL YEAR 2024 RESULTSOpens in new window](https://newsroom.chipotle.com/2025-02-04-CHIPOTLE-ANNOUNCES-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS)
-
-
-
-
-
-FOURTH QUARTER COMPARABLE SALES INCREASE 5.4% DRIVEN BY 4.0% TRANSACTION GROWTH FULL YEAR 2024 COMPARABLE SALES INCREASE 7.4% DRIVEN BY 5.3% TRANSACTION GROWTH NEWPORT BEACH, Calif., Feb. 4, 2025...
-
-- [![](https://mma.prnewswire.com/media/2607440/Chipotle_ExtraSunday_PR_Asset.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-01-28-CHIPOTLE-ANSWERS-THE-CALL-FROM-FOOTBALL-FANS-AND-INTRODUCES-EXTRA-SUNDAY-ON-FEBRUARY-10,-FEATURING-FREE-GUAC-AND-QUESO-BLANCO-FOR-CHIPOTLE-REWARDS-MEMBERS)
-
-
-
-Jan 28, 2025
-
-
-
-[CHIPOTLE ANSWERS THE CALL FROM FOOTBALL FANS AND INTRODUCES "EXTRA SUNDAY" ON FEBRUARY 10, FEATURING FREE GUAC AND QUESO BLANCO FOR CHIPOTLE REWARDS MEMBERSOpens in new window](https://newsroom.chipotle.com/2025-01-28-CHIPOTLE-ANSWERS-THE-CALL-FROM-FOOTBALL-FANS-AND-INTRODUCES-EXTRA-SUNDAY-ON-FEBRUARY-10,-FEATURING-FREE-GUAC-AND-QUESO-BLANCO-FOR-CHIPOTLE-REWARDS-MEMBERS)
-
-
-
-
-
-More than 40% of employed Americans think the Monday after the men's professional American football championship should be a national holiday in the U.S.1 In response, Chipotle will give Monday,...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2025-01-28-CHIPOTLE-ANSWERS-THE-CALL-FROM-FOOTBALL-FANS-AND-INTRODUCES-EXTRA-SUNDAY-ON-FEBRUARY-10,-FEATURING-FREE-GUAC-AND-QUESO-BLANCO-FOR-CHIPOTLE-REWARDS-MEMBERS#assets_20295_122787-117)
-
-- [![](https://mma.prnewswire.com/media/2598324/Chipotle_Plantible_Duckweed.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED)
-
-
-
-Jan 15, 2025
-
-
-
-[CHIPOTLE'S CULTIVATE NEXT FUND INVESTS IN AQUATIC PLANT-BASED TECHNOLOGIES THAT AIM TO EMULATE ANIMAL PROTEIN AND SCALE MORE SUSTAINABLE CATTLE FEEDOpens in new window](https://newsroom.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED)
-
-
-
-
-
-Plantible is a vertically integrated biology company unlocking the potential of duckweed to create a plant-based protein that emulates the characteristics of animal-based proteins CH4 Global is...
-
-
-
-
-
-  - [Photos2Opens in new window](https://newsroom.chipotle.com/2025-01-15-CHIPOTLES-CULTIVATE-NEXT-FUND-INVESTS-IN-AQUATIC-PLANT-BASED-TECHNOLOGIES-THAT-AIM-TO-EMULATE-ANIMAL-PROTEIN-AND-SCALE-MORE-SUSTAINABLE-CATTLE-FEED#assets_20295_122786-117)
-
-- [![](https://mma.prnewswire.com/media/2589219/Chipotle_Strava_City_Challenge_2025.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2025-01-02-CHIPOTLE-X-STRAVA-PARTNERSHIP-GOES-GLOBAL-INTRODUCING-THE-CITY-CHALLENGE-IN-25-MARKETS-TO-KICK-OFF-2025)
-
-
-
-Jan 2, 2025
-
-
-
-[CHIPOTLE X STRAVA PARTNERSHIP GOES GLOBAL: INTRODUCING "THE CITY CHALLENGE" IN 25 MARKETS TO KICK OFF 2025Opens in new window](https://newsroom.chipotle.com/2025-01-02-CHIPOTLE-X-STRAVA-PARTNERSHIP-GOES-GLOBAL-INTRODUCING-THE-CITY-CHALLENGE-IN-25-MARKETS-TO-KICK-OFF-2025)
-
-
-
-
-
-The popular "Chipotle segments" on Strava are expanding to 25 cities, including international destinations for the first time Chipotle will motivate guests to achieve their goals with a new...
-
-
-
-
-
-  - [Photos2Opens in new window](https://newsroom.chipotle.com/2025-01-02-CHIPOTLE-X-STRAVA-PARTNERSHIP-GOES-GLOBAL-INTRODUCING-THE-CITY-CHALLENGE-IN-25-MARKETS-TO-KICK-OFF-2025#assets_20295_122785-117)
-
-- Dec 3, 2024
-
-
-
-[CHIPOTLE MEXICAN GRILL TO ANNOUNCE FOURTH QUARTER AND FULL YEAR 2024 RESULTS ON FEBRUARY 4, 2025Opens in new window](https://newsroom.chipotle.com/2024-12-03-CHIPOTLE-MEXICAN-GRILL-TO-ANNOUNCE-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS-ON-FEBRUARY-4,-2025)
-
-
-
-
-
-Chipotle Mexican Grill (NYSE: CMG) will host a conference call on Tuesday, February 4, 2025 at 4:30 PM Eastern time to discuss fourth quarter and full year 2024 financial results and provide a...
-
-- [![](https://mma.prnewswire.com/media/2562625/1000th_Chipotlane_Exterior.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2024-11-20-CHIPOTLE-REACHES-1,000TH-CHIPOTLANE-MILESTONE)
-
-
-
-Nov 20, 2024
-
-
-
-[CHIPOTLE REACHES 1,000TH CHIPOTLANE MILESTONEOpens in new window](https://newsroom.chipotle.com/2024-11-20-CHIPOTLE-REACHES-1,000TH-CHIPOTLANE-MILESTONE)
-
-
-
-
-
-The 1,000th Chipotlane will open in the Kansas City metro area on Thursday, November 21 Chipotle anticipates opening 315 to 345 new restaurants in 2025 with at least 80% featuring a Chipotlane...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2024-11-20-CHIPOTLE-REACHES-1,000TH-CHIPOTLANE-MILESTONE#assets_20295_122783-117)
-
-- [![](https://mma.prnewswire.com/media/2556046/All_I_Want_Is_Chipotle_HERO.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2024-11-13-CHIPOTLE-SLEIGHS-HOLIDAY-GIFTING-WITH-ALL-I-WANT-IS-CHIPOTLE-COLLECTION-FEATURING-VIRAL-FAN-INSPIRED-CREATIONS)
-
-
-
-Nov 13, 2024
-
-
-
-[CHIPOTLE SLEIGHS HOLIDAY GIFTING WITH "ALL I WANT IS CHIPOTLE" COLLECTION FEATURING VIRAL FAN-INSPIRED CREATIONSOpens in new window](https://newsroom.chipotle.com/2024-11-13-CHIPOTLE-SLEIGHS-HOLIDAY-GIFTING-WITH-ALL-I-WANT-IS-CHIPOTLE-COLLECTION-FEATURING-VIRAL-FAN-INSPIRED-CREATIONS)
-
-
-
-
-
-The collection features its previously sold-out Cilantro Soap, "Water" Cup Candle and Car Napkin Holder Chipotle Rewards members have an exclusive opportunity to win the entire set through the...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2024-11-13-CHIPOTLE-SLEIGHS-HOLIDAY-GIFTING-WITH-ALL-I-WANT-IS-CHIPOTLE-COLLECTION-FEATURING-VIRAL-FAN-INSPIRED-CREATIONS#assets_20295_122782-117)
-
-- [![](https://mma.prnewswire.com/media/2554215/2024_ScottBoatwright_Chipotle_CEO.jpg?p=thumbnail)Opens in new window](https://newsroom.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD)
-
-
-
-Nov 11, 2024
-
-
-
-[CHIPOTLE NAMES SCOTT BOATWRIGHT CHIEF EXECUTIVE OFFICER AND MEMBER OF THE BOARDOpens in new window](https://newsroom.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD)
-
-
-
-
-
-Chipotle Mexican Grill (NYSE: CMG) today announced that after a robust and thorough process, its Board of Directors has appointed Scott Boatwright as chief executive officer and a member of the...
-
-
-
-
-
-  - [Photos1Opens in new window](https://newsroom.chipotle.com/2024-11-11-CHIPOTLE-NAMES-SCOTT-BOATWRIGHT-CHIEF-EXECUTIVE-OFFICER-AND-MEMBER-OF-THE-BOARD#assets_20295_122781-117)
-
 Show
 
 100
@@ -2080,5 +2066,3 @@ per page
 - [Opens in new window](https://twitter.com/share?url=https%3A%2F%2Fnewsroom.chipotle.com%2Findex.php%3Fs%3D20295 "Twitter Share")
 - [email](https://newsroom.chipotle.com/press-releases?l=100#email "email")
 - [Opens in new window](https://newsroom.chipotle.com/index.php?s=20324&rsspage=20295 "rss")
-
-[5Opens in new window](https://newsroom.chipotle.com/press-releases?l=5) [10Opens in new window](https://newsroom.chipotle.com/press-releases?l=10) [25Opens in new window](https://newsroom.chipotle.com/press-releases?l=25) [50Opens in new window](https://newsroom.chipotle.com/press-releases?l=50) [100Opens in new window](https://newsroom.chipotle.com/press-releases?l=100)

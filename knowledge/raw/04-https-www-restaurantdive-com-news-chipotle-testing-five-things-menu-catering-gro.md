@@ -1,40 +1,8 @@
 ---
-title: Chipotle is testing these 5 things to bring back buzz | Restaurant Dive
+title: Chipotle is testing these 5 things to bring back buzz
 url: https://www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/
-scraped_at: 2026-09-14T11:23:42
+scraped_at: 2026-12-15T00:04:35
 ---
-
-[Skip to main content](https://www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/#skip-link-target)
-
-# Don’t miss tomorrow’s restaurant industry news
-
-
-
-Let Restaurant Dive’s free newsletter keep you informed, straight from your inbox.
-
-
-
-
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
-
-[![Informa Tech Target Logo](https://d12v9rtnomnebu.cloudfront.net/logo/ITechTarget-Orbit-W_rgb.png)Informa TechTarget\|](https://www.informatechtarget.com/)
-
-- [Food Dive](https://www.fooddive.com/)
-- [Grocery Dive](https://www.grocerydive.com/)
-- [Marketing Dive](https://www.marketingdive.com/)
-- [Retail Dive](https://www.retaildive.com/)
-
-[Explore our brands![Informa TechTarget Brands](https://d12v9rtnomnebu.cloudfront.net/logo/link-external-wht.svg)](https://www.informatechtarget.com/our-brands/) [An Informa TechTarget Publication](https://www.informatechtarget.com/)
-
-Search
-
-![](https://www.restaurantdive.com/static/img/menu_icons/close.svg?313321260226)![](https://www.restaurantdive.com/static/img/menu_icons/ai_search.svg?310516080626)
-
-## People also ask
-
-- Loading questions...
 
 An article from![site logo](https://d12v9rtnomnebu.cloudfront.net/logo/printer_friendly/restaurant.jpg)
 
@@ -49,29 +17,10 @@ Published June 15, 2026
 
 [Julie Littman](https://www.restaurantdive.com/editors/jlittman/) Senior Editor
 
-- ![](https://www.restaurantdive.com/static/img/social_icons/share-icon.svg?313321260226)Share
-
-
-  - ![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/share-link-box.svg?313321260226)Copy link
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/email.svg?313321260226)Email](mailto:?Subject=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz&Body=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/linkedin.svg?313321260226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/&title=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/x.svg?313321260226)X/Twitter](https://twitter.com/intent/tweet?text=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz%20https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/%20via%20@restaurantdive)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/facebook.svg?313321260226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-  - ![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/print.svg?313321260226)Print
-
-- [![](https://www.restaurantdive.com/static/img/social_icons/article_page/license-icon.svg?313321260226)License](https://www.restaurantdive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-- [![](https://www.restaurantdive.com/static/img/social_icons/article_page/bookmark-add.svg?313321260226)Add us on Google](https://www.google.com/preferences/source?q=https://www.restaurantdive.com)
-
 ![A sign on a Chipotle restaurant.](https://imgproxy.divecdn.com/Doa4cDfNYfFD5P5vHZsCGpeNFicM2G4T-XOXkABJhPc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjExNjY0MjIyLmpwZw==.webp)
 
 A Chipotle store stands in the Bronx on April 23, 2025 in New York City.
 Spencer Platt via Getty Images
-
-![](https://www.restaurantdive.com/static/img/play.svg?313321260226)
-Listen to the article
-
-
-6 min
 
 This audio is auto-generated. Please let us know if you have [feedback](https://www.restaurantdive.com/contact/).
 
@@ -108,16 +57,6 @@ Chipotle is testing several remodel packages at 20 restaurants across three diff
 
 Keep up with the story. Subscribe to the Restaurant Dive free daily newsletter
 
-Email:
-
-- Select user consent:[ ]
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
-
-
-Sign upA valid email address is required.Please select at least one newsletter.
-
 In 2017, when Boatwright joined the company, Chipotle’s assets were in distress. He initially focused on fixing things such as broken tiles, busted light fixtures, torn booths, bringing more light into dining rooms and addressing deferred maintenance, he said. Many of those fixes included painting walls light and installing new lamps with brighter bulbs.
 
 “I think that worked well for about 10 years,” he said. “And I think we’ve gotten to a point now where some of our assets, no matter how much we reinvest in maintenance costs or maintenance capital, just need a facelift.”
@@ -138,25 +77,25 @@ The biggest concern has been if Chipotle could scale catering. Competitors have 
 
 ### Read More in Menu Development
 
-[![A close up shot of a burger with two patties.](https://imgproxy.divecdn.com/ksf8R6qfQgfgimXgfaGZMxOco8jpcG3NBCBRxGsiHu8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DSl9Bbmd1cy1NYXhpbXVzX1BSLVN0dW50XzI3MDB4MTgwMC5qcGc=.webp)](https://www.restaurantdive.com/news/carls-jr-cooked-order-initiative-angus-maximus-food-quality/829947/) Sept. 10, 2026 [Carl’s Jr institutes cook-to-order standard](https://www.restaurantdive.com/news/carls-jr-cooked-order-initiative-angus-maximus-food-quality/829947/)
+[![A person holds a GLP-1 blue pen over a plate of food.](https://imgproxy.divecdn.com/1tMcohg8D5491psxzun0zxh2Eo_v3kkzQo1KGlZ3M6U/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMjQ5MzE5NzgwLmpwZw==.webp)](https://www.restaurantdive.com/news/restaurant-glp1-menu-trends/876686/) Dec. 14, 2026 [Why restaurants shouldn’t treat GLP-1 users like traditional dieters](https://www.restaurantdive.com/news/restaurant-glp1-menu-trends/876686/)
 
-[![A sign that says "Since 1956 Jersey Miek's Subs"](https://imgproxy.divecdn.com/cowRLApftvMsQO1d2QzYi90HBDNMAjQg3SMn3HK-_dA/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTQxNjIzMzYxLmpwZw==.webp)](https://www.restaurantdive.com/news/jersey-mikes-development-uk-debut-operations-loyalty/829907/) Sept. 9, 2026 [4 key numbers shed light on Jersey Mike’s strategy](https://www.restaurantdive.com/news/jersey-mikes-development-uk-debut-operations-loyalty/829907/)
+[![A photograph of a drive-thru sign that says "we are out of Snoopy beanies."](https://imgproxy.divecdn.com/hgwxDi_GSDrO_j2TMcZAH82C1xDIOUoq2-cgxjaQjd8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfMTA4My5qcGc=.webp)](https://www.restaurantdive.com/news/burger-king-peanuts-pack-traffic-spiked-50-percent-placerai/877011/) Dec. 11, 2026 [Burger King’s Peanuts Pack drives nearly 50% traffic spike](https://www.restaurantdive.com/news/burger-king-peanuts-pack-traffic-spiked-50-percent-placerai/877011/)
 
-[![Heads of iceberg lettuce in a grocery store.](https://imgproxy.divecdn.com/gbUvC9Jc81_VD8nSxMC0EaPTXIS5Mn8MGVD9ncpMrQg/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pY2ViZXJnLWxldHR1Y2UuanBn.webp)](https://www.restaurantdive.com/news/cyclospora-lettuce-parasite-taylor-farms-taco-bell-lessons-learned/829131/) Sept. 3, 2026 [Can restaurants avoid the next Cyclospora outbreak?](https://www.restaurantdive.com/news/cyclospora-lettuce-parasite-taylor-farms-taco-bell-lessons-learned/829131/)
+[![An image of a Jack in the Box restaurant.](https://imgproxy.divecdn.com/iMDKfyUHfd2W7I6OAkQRUbKiNIjV1vZY9lpu3y2kuFc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzE3NjY3MTE3LmpwZw==.webp)](https://www.restaurantdive.com/news/jack-in-the-box-comps-sales-grow-at-last/876940/) Dec. 10, 2026 [Jack in the Box posts best quarter in years](https://www.restaurantdive.com/news/jack-in-the-box-comps-sales-grow-at-last/876940/)
 
-[![Three pumpkin themed coffee drinks from Starbucks. Two are iced, one is hot and has whipped cream.](https://imgproxy.divecdn.com/ovHy_MpYryDPdx3UhAfyw2S2Z544Uxkqalb2mCTrE7Q/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TQlgyMDI1MDcxOF9TdGFyYnVja3NfRmFsbF9QdW1wa2luQmV2ZXJhZ2VzLmpwZw==.webp)](https://www.restaurantdive.com/news/starbucks-pumpkin-spice-latte-launch-sales-win/829268/) Sept. 1, 2026 [Starbucks’ pumpkin spice launch breaks records, again](https://www.restaurantdive.com/news/starbucks-pumpkin-spice-latte-launch-sales-win/829268/)
+[![Hands hold a burger with an orange drink in the background](https://imgproxy.divecdn.com/dHmznwoNzBtuzWVcD9BwGxViu4r142Ta2Z8y7Q5MZgs/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9idXJnZXItc21hbGwuanBn.webp)](https://www.restaurantdive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876672/) Dec. 9, 2026 [5 trends shaping today’s restaurant supply chains](https://www.restaurantdive.com/news/5-trends-shaping-todays-restaurant-supply-chains/876672/)
 
-[![A photo collage shows content creators with food from Chipotle](https://imgproxy.divecdn.com/SIpyfk5vKUFZzIuYrsU0_99nG1DBD6EvzncVhe5PcrI/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS8wRTV1OXdnUS5qcGVn.webp)](https://www.restaurantdive.com/news/chipotle-deploys-100-creators-for-latest-ads-spotlighting-fresh-food/829234/) Sept. 1, 2026 [Chipotle deploys 100 creators for latest ads spotlighting fresh food](https://www.restaurantdive.com/news/chipotle-deploys-100-creators-for-latest-ads-spotlighting-fresh-food/829234/)
+[![Taco Bell Nacho Fries](https://imgproxy.divecdn.com/ci63ibbZnA4hQWnNB-hXoQrcuvDxYh3vYkh8hVjhRbU/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9OYWNob19Gcmllc19Gb3JldmVyXzJfMTQ1MHg4NTAuanBn.webp)](https://www.restaurantdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876648/) Dec. 8, 2026 [Taco Bell’s CMO on turning customer obsessions into marketing gold](https://www.restaurantdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876648/)
 
-[![Domino's](https://imgproxy.divecdn.com/d6MrMzEhTDzI2fOIfG6iZcyu4mQ1J1D_c_l4_HJ0epc/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9ET01JTk9fU2hhcmVJbWFnZS0xLnBuZw==.webp)](https://www.restaurantdive.com/news/how-dominos-is-taking-on-the-big-mac-whopper-and-other-fast-food-icons/829148/) Aug. 31, 2026 [How Domino’s is taking on the Big Mac, Whopper and other fast-food icons](https://www.restaurantdive.com/news/how-dominos-is-taking-on-the-big-mac-whopper-and-other-fast-food-icons/829148/)
+[![circle k](https://imgproxy.divecdn.com/580_GPajLmH2Fzu8cUw3S-Qi24tf3-AjXAJPdeaVWqM/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pbWFnZV8yNjUucG5n.webp)](https://www.restaurantdive.com/news/couche-tard-to-open-several-more-getgo-inspired-cafes-in-fiscal-2027-ceo/876108/) Dec. 2, 2026 [Couche-Tard to open several more GetGo-inspired cafes in fiscal 2027, CEO says](https://www.restaurantdive.com/news/couche-tard-to-open-several-more-getgo-inspired-cafes-in-fiscal-2027-ceo/876108/)
 
-[![A cup of Starbucks Pumpkin Spice Latte is held up in front of overlay text that reads: "There's Only One Pumpkin Spice Latte"](https://imgproxy.divecdn.com/oe0y7I2Fr5hQJ7FqTl-Vvznf01-6TNdNf941KsivBms/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9UaGVfT25lX2FuZF9Pbmx5Xy1fWW91VHViZV9UaHVtYm5haWwuanBn.webp)](https://www.restaurantdive.com/news/is-starbucks-pumpkin-spice-latte-basic-martha-stewart-answers-in-new-ad/829012/) Aug. 28, 2026 [Is Starbucks’ Pumpkin Spice Latte ‘basic’? Martha Stewart answers in new ads](https://www.restaurantdive.com/news/is-starbucks-pumpkin-spice-latte-basic-martha-stewart-answers-in-new-ad/829012/)
+[![An advertisement for Tropical Smoothie Cafe depicting food and drink options on a wall. The add includes copy that reads "Wait 'til you hit the crunch" and Yeah, this feels like a Bahama Mama kinda day."](https://imgproxy.divecdn.com/jgV4OVI1cLe-cchsuEg1N-9cgs_jsyt_ZyjrvPk1UdA/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9Ucm9waWNhbC1TbW9vdGhpZS1DYWZlLVdpbGRwb3N0aW5nLmpwZw==.webp)](https://www.restaurantdive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875248/) Nov. 24, 2026 [Tropical Smoothie powers expansion with strong supplier relationships, data strategy](https://www.restaurantdive.com/news/tropical-smoothie-powers-expansion-with-strong-supplier-relationships-data/875248/)
 
-[![Four Cold Brews, three with flavored cold foam toppings.](https://imgproxy.divecdn.com/ZKoiNk_NjglMjF6b7aLWySuIRqv2FRkG5agiNkCbnsQ/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9FNl8yNl9MTUNfQ29sZEJyZXdzX1BSLUZ1bGxMaW5ldXAtcG5nLmpwZw==.webp)](https://www.restaurantdive.com/news/nra-dirty-soda-coffee-beverage-only-gen-z-occasions/828942/) Aug. 27, 2026 [How Gen Z, millennials drive beverage-only restaurant visits](https://www.restaurantdive.com/news/nra-dirty-soda-coffee-beverage-only-gen-z-occasions/828942/)
+[![A closeup picture of a person picking up a Gordita Crunch Duo from a display of four of the Taco Bell menu items.](https://imgproxy.divecdn.com/FhdBkmSNhjn8NMzImycLORI-tcXFfRgshr6udg46Jk8/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9FMTBfMjZfTkFUX0dvcmRpdGFzQ3J1bmNoRHVvc19QUl9OZXdzcm9vbV9Cb3RoXzA5MDgtanBnLmpwZw==.webp)](https://www.restaurantdive.com/news/yum-brands-2027-annual-food-trends-report/874990/) Nov. 18, 2026 [Yum Brands: Snacks, experience and global flavors will rule 2027](https://www.restaurantdive.com/news/yum-brands-2027-annual-food-trends-report/874990/)
 
-[Want to see more stories in **Menu Development**?\\
-\\
-\\
+[Want to see more stories in **Menu Development**?\
+\
+\
 Read More ➔](https://www.restaurantdive.com/topic/menu-development/)
 
 “I think our food travels better. I think people love the Chipotle experience when it’s right from a catering perspective,” Boatwright said. “And we need to make sure we can deliver on the expectations for the consumer, deliver on our brand promise and not fracture lunch and dinner in a Chipotle restaurant.”
@@ -175,329 +114,4 @@ The platform also was originally priced at $58. When it was first launched, Chip
 
 “$50 really moves the needle. It’s still margin accretive. It’s proven to be highly incremental. And so we feel comfortable getting a sharper price point, naming it correctly and really promoting it effectively through social channels and digitally that it will have a meaningful uplift on the business,” Boatwright said.
 
-### Recommended Reading
-
-- [Chipotle adopts new growth plan as sales slide](https://www.restaurantdive.com/news/chipotle-strategic-plan-recipe-growth-q4-2025-results/811322/)By
-
-
-
-[Julie Littman](https://www.restaurantdive.com/editors/jlittman/)
-
-
-•
-Feb. 4, 2026
-
-- [![](https://www.restaurantdive.com/static/img/social_icons/article_page/bookmark-add.svg?313321260226)Add us on Google](https://www.google.com/preferences/source?q=https://www.restaurantdive.com)
-- ![](https://www.restaurantdive.com/static/img/social_icons/share-icon.svg?313321260226)Share
-
-
-  - ![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/share-link-box.svg?313321260226)Copy link
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/email.svg?313321260226)Email](mailto:?Subject=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz&Body=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/linkedin.svg?313321260226)LinkedIn](https://www.linkedin.com/shareArticle?mini=true&url=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/&title=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/x.svg?313321260226)X/Twitter](https://twitter.com/intent/tweet?text=Chipotle%20is%20testing%20these%205%20things%20to%20bring%20back%20buzz%20https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/%20via%20@restaurantdive)
-  - [![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/facebook.svg?313321260226)Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A//www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-  - ![](https://www.restaurantdive.com/static/img/social_icons/share_dropdown/print.svg?313321260226)Print
-  - [![](https://www.restaurantdive.com/static/img/social_icons/article_page/cart.svg?313321260226)License](https://www.restaurantdive.com/selfservice/article-licensing/submit/?newspostUrl=https://www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/)
-
-Filed Under:[Menu Development,](https://www.restaurantdive.com/topic/menu-development/)[Operations,](https://www.restaurantdive.com/topic/operations/)[Catering](https://www.restaurantdive.com/topic/catering/)
-
-### Restaurant Dive news delivered to your inbox
-
-Get the free daily newsletter read by industry experts
-
-Email:
-
-- Select user consent:[ ]
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
-
-
-Sign upA valid email address is required.Please select at least one newsletter.
-
-![Newsletter example on mobile](https://imgproxy.divecdn.com/z0agfhPf9yeDlWJQ7_a0VusOvY8N9cxF_IFU65IgX9M/raw:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL3NpdGV0aGVtZXMvZGl2ZS9hcnRpY2xlLXNpZ251cC5wbmc=)
-
-### Editors’ picks
-
-- [![An image of a next gen Dunkin' in Woodstock, Georgia.](https://imgproxy.divecdn.com/tfYK_8455kADz4hSg7lPigyiXnAQdlShIS93a1Pch00/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdW5raW5fbmV4dF9nZW5fdW5pdC5qcGc=.webp)](https://www.restaurantdive.com/news/did-dunkin-get-it-wrong-with-coffee-discount-loyalty-shakeup/635311/)![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-Courtesy of Dunkin’
-
-![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-
-
-### [Did Dunkin’ get its loyalty shakeup wrong?](https://www.restaurantdive.com/news/did-dunkin-get-it-wrong-with-coffee-discount-loyalty-shakeup/635311/)
-
-
-
-The revamped program’s emphasis on food items could be a play for higher check sizes, but making members pay a premium for coffee rewards could burn the chain.
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne •
-
-
-
-
-
-
-
-Oct. 31, 2022
-
-- [![An image of a man and a woman looking at a tablet and doing financials in a restaurant.](https://imgproxy.divecdn.com/_mLsnsFQ2wA6z0Oz9WIpPR4ebgFGLE_lcNzDg6x3xc0/g:nowe:2:23/c:1197:676/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTY1MDc5NjA5LmpwZw==.webp)](https://www.restaurantdive.com/news/how-inflation-impacts-restaurants-what-data-shows/635647/)![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-Getty Images
-
-![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-
-
-### [How bad is restaurant inflation? Here’s what the data shows.](https://www.restaurantdive.com/news/how-inflation-impacts-restaurants-what-data-shows/635647/)
-
-
-
-As rising wages and operating costs push chains to increase menu prices, consumers are trading down and seeking more value-focused dining options.
-
-
-
-
-
-
-
-By Julie Littman •
-
-
-
-
-
-
-
-Nov. 3, 2022
-
-
-### Restaurant Dive news delivered to your inbox
-
-Get the free daily newsletter read by industry experts
-
-Email:
-
-- Select user consent:[ ]
-By signing up to receive our newsletter, you agree to our
-[Terms of Use](https://www.informatechtarget.com/terms-of-use/) and
-[Privacy Policy](https://www.informatechtarget.com/privacy-policy/). You can unsubscribe at anytime.
-
-
-Sign upA valid email address is required.Please select at least one newsletter.
-
-![Newsletter example on mobile](https://imgproxy.divecdn.com/z0agfhPf9yeDlWJQ7_a0VusOvY8N9cxF_IFU65IgX9M/raw:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL3NpdGV0aGVtZXMvZGl2ZS9hcnRpY2xlLXNpZ251cC5wbmc=)
-
-## Company Announcements
-
-[View all](https://www.restaurantdive.com/press-release/)
-
-\| [Post a press release](https://www.restaurantdive.com/press-release/get-started/)
-
-[Metafoodx Launches iOS App, Bringing Real-Time Kitchen Data to Chefs\\
-\\
-\\
-From Metafoodx\\
-\\
-September 10, 2026\\
-\\
-![Metafoodx logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1789054496/press_release/assets/company_logos/Metafoodx_Logo_Square_1_weyl3i.png)](https://www.restaurantdive.com/press-release/20260910-metafoodx-launches-ios-app-bringing-real-time-kitchen-data-to-chefs/) [Half of Air Travelers Would Switch Airlines Over a Carry-On Fee; Service Reputation Is the Onl…\\
-\\
-\\
-From Sogolytics\\
-\\
-September 02, 2026\\
-\\
-![Sogolytics logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1788365956/press_release/assets/company_logos/SogoLogo_press_release_lifweh.png)](https://www.restaurantdive.com/press-release/20260902-half-of-air-travelers-would-switch-airlines-over-a-carry-on-fee-service-re-1/) [Alamance Foods Launches AFI Labs\\
-\\
-\\
-From Alamance Foods\\
-\\
-September 01, 2026\\
-\\
-![Alamance Foods logo](https://res.cloudinary.com/dmgi9movl/image/upload/c_fit/v1788198498/press_release/assets/company_logos/AFI_Logo_Stack_Blue_y5zdfp.png)](https://www.restaurantdive.com/press-release/20260831-alamance-foods-launches-afi-labs/) [Deliverect and Bounteous Forge Global Partnership to Advance Branded Digital Ordering\\
-\\
-\\
-From Deliverect\\
-\\
-August 24, 2026](https://www.restaurantdive.com/press-release/20260821-deliverect-and-bounteous-forge-global-partnership-to-advance-branded-digita-1/)
-
-
-Editors’ picks
-
-
-- [![Starbucks Workers United / Starbucks pro-union employees](https://imgproxy.divecdn.com/mzAGB_BTYX_DO_JGmmlkUzcCQb-dJNfh4mH0RHVOAww/g:nowe:20:217/c:1507:851/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS83LkpQRw==.webp)](https://www.restaurantdive.com/news/5-store-level-changes-driving-the-starbucks-union/636052/)![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-Permission granted by Starbucks Workers United
-
-![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-
-
-Starbucks unionization efforts
-
-
-
-### [5 store-level changes driving the Starbucks union](https://www.restaurantdive.com/news/5-store-level-changes-driving-the-starbucks-union/636052/)
-
-
-
-The union’s proposals often focus on specific changes to systems workers interact with all day, every day, including equipment and mobile ordering.
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne •
-
-
-
-
-
-
-
-Nov. 10, 2022
-
-- [![An image of a next gen Dunkin' in Woodstock, Georgia.](https://imgproxy.divecdn.com/tfYK_8455kADz4hSg7lPigyiXnAQdlShIS93a1Pch00/g:ce/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9EdW5raW5fbmV4dF9nZW5fdW5pdC5qcGc=.webp)](https://www.restaurantdive.com/news/did-dunkin-get-it-wrong-with-coffee-discount-loyalty-shakeup/635311/)![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-Courtesy of Dunkin’
-
-![Image attribution tooltip](https://www.restaurantdive.com/static/images/info-icon.png?234917240220)
-
-
-
-### [Did Dunkin’ get its loyalty shakeup wrong?](https://www.restaurantdive.com/news/did-dunkin-get-it-wrong-with-coffee-discount-loyalty-shakeup/635311/)
-
-
-
-The revamped program’s emphasis on food items could be a play for higher check sizes, but making members pay a premium for coffee rewards could burn the chain.
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne •
-
-
-
-
-
-
-
-Oct. 31, 2022
-
-
-Latest in Menu Development
-
-
-- [![A close up shot of a burger with two patties.](https://imgproxy.divecdn.com/9TOwDGBTWHyaoDn8a4meqNF3WR66BFPOWy6hveYaP1s/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DSl9Bbmd1cy1NYXhpbXVzX1BSLVN0dW50XzI3MDB4MTgwMC5qcGc=.webp)](https://www.restaurantdive.com/news/carls-jr-cooked-order-initiative-angus-maximus-food-quality/829947/)
-
-
-
-
-
-[Carl’s Jr institutes cook-to-order standard](https://www.restaurantdive.com/news/carls-jr-cooked-order-initiative-angus-maximus-food-quality/829947/)
-
-
-
-
-
-
-
-By Julie Littman
-
-
-
-- [![A sign that says "Since 1956 Jersey Miek's Subs"](https://imgproxy.divecdn.com/dzFip0IsouZvmoDOV4D054qfPJEcQWXMj-F5cUtWWbc/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTQxNjIzMzYxLmpwZw==.webp)](https://www.restaurantdive.com/news/jersey-mikes-development-uk-debut-operations-loyalty/829907/)
-
-
-
-
-
-[4 key numbers shed light on Jersey Mike’s strategy](https://www.restaurantdive.com/news/jersey-mikes-development-uk-debut-operations-loyalty/829907/)
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne
-
-
-
-- [![Heads of iceberg lettuce in a grocery store.](https://imgproxy.divecdn.com/hqnL5dxpdWS9Aq3V0VB_usctpVveQ9ahZ0HbpK4PD9Q/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9pY2ViZXJnLWxldHR1Y2UuanBn.webp)](https://www.restaurantdive.com/news/cyclospora-lettuce-parasite-taylor-farms-taco-bell-lessons-learned/829131/)
-
-
-
-
-
-[Can restaurants avoid the next Cyclospora outbreak?](https://www.restaurantdive.com/news/cyclospora-lettuce-parasite-taylor-farms-taco-bell-lessons-learned/829131/)
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne
-
-
-
-- [![Three pumpkin themed coffee drinks from Starbucks. Two are iced, one is hot and has whipped cream.](https://imgproxy.divecdn.com/VxZ-lTBtnpq7kFV59n5_yrChNGq1daKHEoOLEvWzWXM/g:ce/rs:fill:600:338:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TQlgyMDI1MDcxOF9TdGFyYnVja3NfRmFsbF9QdW1wa2luQmV2ZXJhZ2VzLmpwZw==.webp)](https://www.restaurantdive.com/news/starbucks-pumpkin-spice-latte-launch-sales-win/829268/)
-
-
-
-
-
-[Starbucks’ pumpkin spice launch breaks records, again](https://www.restaurantdive.com/news/starbucks-pumpkin-spice-latte-launch-sales-win/829268/)
-
-
-
-
-
-
-
-By Aneurin Canham-Clyne
-
-
-
-
-* * *
-
-* * *
-
-[![Informa TechTarget](https://www.restaurantdive.com/static/img/ITechTarget-Logo.png?313321260226)](https://www.informatechtarget.com/)
-
-
-This website is owned and operated by
-[Informa TechTarget](https://www.informatechtarget.com/),
-a global network that informs, influences and connects the world’s technology buyers and sellers.
-
-
-
-© 2025 TechTarget, Inc. or its subsidiaries. All rights reserved. An Informa PLC company.
-
-
-[Privacy policy](https://www.informatechtarget.com/privacy-policy/)
-\| [Terms of use](https://www.informatechtarget.com/terms-of-use/)
-\| [Take down policy](https://www.industrydive.com/takedown-policy/)
-\| [Cookie Preferences / Do Not Sell](https://www.restaurantdive.com/news/chipotle-testing-five-things-menu-catering-group-meals/822853/#)
-
-reCAPTCHA
-
-Recaptcha requires verification.
-
-protected by **reCAPTCHA**
+Filed Under:[Menu Development](https://www.restaurantdive.com/topic/menu-development/), [Operations](https://www.restaurantdive.com/topic/operations/), [Catering](https://www.restaurantdive.com/topic/catering/)
